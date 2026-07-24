@@ -2857,12 +2857,10 @@ dotenv@^16.3.0:
   resolved "https://registry.yarnpkg.com/dotenv/-/dotenv-16.4.5.tgz#cdd3b3b604cb327e286b4762e13502f717cb099f"
   integrity sha512-ZmdL2rui+eB2YwhsWzjInR8LldtZHGDoQ1ugH85ppHKwpUHL7j7rN0Ti9NCnGiQbhaZ11FpR+7ao1dNsmduNUg==
 
-dropbox@^10.34.0:
-  version "10.34.0"
-  resolved "https://registry.yarnpkg.com/dropbox/-/dropbox-10.34.0.tgz#a4b17dad4c320855fe45b5b9786a8aaf869c3ade"
-  integrity sha512-5jb5/XzU0fSnq36/hEpwT5/QIep7MgqKuxghEG44xCu7HruOAjPdOb3x0geXv5O/hd0nHpQpWO+r5MjYTpMvJg==
-  dependencies:
-    node-fetch "^2.6.1"
+dropbox@^10.38.0:
+  version "10.38.0"
+  resolved "https://registry.yarnpkg.com/dropbox/-/dropbox-10.38.0.tgz#fd37b83aea9eb4f4429b5d33e76cad3cd92f83b9"
+  integrity sha512-eYevK/gGLxZPBpX1Zct03HFVPGpNoaPfo0zHjP0uuVj7pI5UAphBlhGTrgEWIBtatmer/sx1bspyKpY8bgDR5Q==
 
 duplexer3@^0.1.4:
   version "0.1.4"
