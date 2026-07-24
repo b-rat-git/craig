@@ -38,3 +38,6 @@ services:
 volumes:
   db_data:
   craig_rec:
+
+  - name: Build Writerside docs using Docker
+  uses: JetBrains/writerside-github-action@v4
