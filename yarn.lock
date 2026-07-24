@@ -625,10 +625,10 @@
   dependencies:
     "@iconify/types" "*"
 
-"@iconify-icons/mdi@^1.2.32":
-  version "1.2.32"
-  resolved "https://registry.yarnpkg.com/@iconify-icons/mdi/-/mdi-1.2.32.tgz#44176b921daddf7a9afd6007add88d0e61bdd3a4"
-  integrity sha512-LLXgR3qQVJdoXbv48d3iMWeQvMZOuSNRVdM/8tQeuepoGdmZXxgbPuLSPoe1s+DTP2N4aKRgsFKmz+Y9GyNAYg==
+"@iconify-icons/mdi@^1.2.48":
+  version "1.2.48"
+  resolved "https://registry.yarnpkg.com/@iconify-icons/mdi/-/mdi-1.2.48.tgz#5610701160239614db6be99104d9d477fef7cd67"
+  integrity sha512-51bfNoRLhYDfxSu0Nyi/uRVq6q/tP4TyEc0vvuNwImrXpxrRJUAWJF2A36CfBkXm3hO9IBlph/CD/XNDJKgG6w==
   dependencies:
     "@iconify/types" "*"
 
